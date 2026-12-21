@@ -244,6 +244,19 @@ export default function Ethics() {
           </Card>
         </div>
 
+        {/* Microsoft CMT Acknowledgment */}
+        <div className="max-w-3xl mx-auto mt-12">
+          <Card className="bg-gray-50 border border-gray-200">
+            <CardContent className="p-6">
+              <p className="text-black leading-relaxed">
+                The Microsoft CMT service was used for managing the peer-reviewing process for this
+                conference. This service was provided for free by Microsoft and they bore all expenses,
+                including costs for Azure cloud services as well as for software development and support.
+              </p>
+            </CardContent>
+          </Card>
+        </div>
+
         {/* Additional Information Footer */}
         <div className="max-w-3xl mx-auto mt-12">
           <Card className="bg-gray-50 border border-gray-200">
