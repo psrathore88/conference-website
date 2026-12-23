@@ -248,6 +248,9 @@ export default function Ethics() {
         <div className="max-w-3xl mx-auto mt-12">
           <Card className="bg-gray-50 border border-gray-200">
             <CardContent className="p-6">
+             <h3 className="text-xl font-semibold mb-3 text-black">
+               Acknowledgment
+              </h3>
               <p className="text-black leading-relaxed">
                 The Microsoft CMT service was used for managing the peer-reviewing process for this
                 conference. This service was provided for free by Microsoft and they bore all expenses,
